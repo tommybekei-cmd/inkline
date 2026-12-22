@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-text="normal" data-palette="slate">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inkline — A calm, voice-first writing workspace for Windows</title>
+    <meta
+      name="description"
+      content="Inkline is a calm, voice-first AI prompt helper and writing workspace for Windows. Speak naturally, save your favorite prompt templates, and work in an interface built to be gentle on your eyes."
+    />
+    <link rel="icon" href="assets/inkline.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="assets/inkline-icon-mark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("inkline-theme");
+          var text = localStorage.getItem("inkline-text-size");
+          var palette = localStorage.getItem("inkline-palette");
+          if (theme === "light" || theme === "dark") {
+            document.documentElement.setAttribute("data-theme", theme);
+          }
+          if (text === "normal" || text === "large" || text === "xlarge") {
+            document.documentElement.setAttribute("data-text", text);
+          }
+          if (
+            palette === "slate" ||
+            palette === "sage" ||
+            palette === "taupe" ||
+            palette === "indigo"
+          ) {
+            document.documentElement.setAttribute("data-palette", palette);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#overview" aria-label="Inkline home">
+          <img
+            class="brand-logo brand-logo-dark"
+            src="assets/inkline-logo-horizontal-dark.png"
+            width="325"
+            height="160"
+            alt="Inkline"
+          />
+          <img
+            class="brand-logo brand-logo-light"
+            src="assets/inkline-logo-horizontal-light.png"
+            width="325"
+            height="160"
+            alt=""
+          />
+        </a>
+
+        <nav class="site-nav" aria-label="Page sections">
+          <a href="#overview">Overview</a>
+          <a href="#requirements">Requirements</a>
+          <a href="#mobile">Mobile</a>
+        </nav>
+
+        <div class="comfort-toolbar" role="region" aria-label="Comfort controls">
+          <div class="toolbar-group">
+            <span class="toolbar-label" id="theme-label">Theme</span>
+            <button
+              type="button"
+              class="theme-toggle"
+              id="theme-toggle"
+              aria-labelledby="theme-label theme-toggle"
+            >
+              <span class="theme-toggle-text">Calm Dark</span>
+            </button>
+          </div>
+
+          <div class="toolbar-group">
+            <span class="toolbar-label" id="text-size-label">Text size</span>
+            <div
+              class="segmented"
+              role="group"
+              aria-labelledby="text-size-label"
+            >
+              <button type="button" data-text-size="normal" aria-pressed="true">
+                Normal
+              </button>
+              <button type="button" data-text-size="large" aria-pressed="false">
+                Large
+              </button>
+              <button type="button" data-text-size="xlarge" aria-pressed="false">
+                Extra Large
+              </button>
+            </div>
+          </div>
+
+          <div class="toolbar-group">
+            <span class="toolbar-label" id="palette-label">Color palette</span>
+            <div
+              class="palette-picker"
+              role="radiogroup"
+              aria-labelledby="palette-label"
+            >
+              <button
+                type="button"
+                class="swatch"
+                data-palette="slate"
+                role="radio"
+                aria-checked="true"
+                aria-label="Soft Slate"
+                title="Soft Slate"
+                style="--swatch: #4a6b82"
+              ></button>
+              <button
+                type="button"
+                class="swatch"
+                data-palette="sage"
+                role="radio"
+                aria-checked="false"
+                aria-label="Muted Sage"
+                title="Muted Sage"
+                style="--swatch: #557161"
+              ></button>
+              <button
+                type="button"
+                class="swatch"
+                data-palette="taupe"
+                role="radio"
+                aria-checked="false"
+                aria-label="Warm Taupe"
+                title="Warm Taupe"
+                style="--swatch: #7d6e63"
+              ></button>
+              <button
+                type="button"
+                class="swatch"
+                data-palette="indigo"
+                role="radio"
+                aria-checked="false"
+                aria-label="Dusty Indigo"
+                title="Dusty Indigo"
+                style="--swatch: #5b6688"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <p class="eyebrow">Windows desktop app</p>
+          <h1>A calm place to speak, prompt, and write.</h1>
+          <p class="lede">
+            Inkline is a voice-first AI prompt helper and writing workspace for
+            Windows, made for everyday people who would rather talk than type.
+            Speak naturally instead of fighting the keyboard, save and reuse
+            your favorite prompt templates, and work in a distraction-free
+            interface built to be gentle on your eyes.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#requirements"
+              >See computer requirements</a
+            >
+            <a class="button button-quiet" href="#highlights">What it helps with</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-card">
+            <img
+              src="assets/inkline-logo-stacked.png"
+              width="1024"
+              height="1024"
+              alt="Inkline stacked logo: crystal inkwell, feather quill, and Copperplate wordmark"
+            />
+          </div>
+          <figcaption>Inkline for Windows</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="highlights" aria-labelledby="highlights-heading">
+        <div class="section-intro">
+          <p class="eyebrow">Overview</p>
+          <h2 id="highlights-heading">Built for ordinary days, not busy dashboards.</h2>
+          <p>
+            Inkline keeps the work simple: talk through what you need, keep the
+            prompts that already help you, and stay in a workspace that does not
+            glare back.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-kicker">Voice-first prompting</p>
+            <h3>Talk instead of type</h3>
+            <p>
+              Speak the way you already think. Inkline is designed around your
+              voice, so you can shape a prompt or a draft without wrestling with
+              the keyboard.
+            </p>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">Reusable prompt templates</p>
+            <h3>Keep your best prompts one click away</h3>
+            <p>
+              Save the wording that works for you. When you need it again, open
+              the template and continue from a familiar starting point.
+            </p>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">Comfort-first workspace</p>
+            <h3>Easy on the eyes, from the first launch</h3>
+            <p>
+              Calm Dark is the default. Warm Light is one click away, with three
+              text sizes and calm accent palettes so the workspace can match how
+              you like to read.
+            </p>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">Flexible AI engine</p>
+            <h3>Cloud key or private local AI</h3>
+            <p>
+              Connect your own cloud API key on a regular Windows PC, or run
+              100% private local AI on a more capable machine when you want the
+              work to stay on your computer.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="section section-requirements"
+        id="requirements"
+        aria-labelledby="requirements-heading"
+      >
+        <div class="section-intro">
+          <p class="eyebrow">Requirements</p>
+          <h2 id="requirements-heading">What computer do you need?</h2>
+          <p>
+            Inkline runs on Windows 10 or 11. The machine you need depends on
+            whether you connect a cloud AI key or run AI privately on your own
+            computer.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card">
+            <p class="badge">Everyday laptop or desktop</p>
+            <h3>Cloud-Key Mode</h3>
+            <p class="compare-lead">Regular Windows PC</p>
+            <ul>
+              <li>Windows 10 or Windows 11</li>
+              <li><strong>8 GB RAM</strong></li>
+              <li>No special graphics card required</li>
+            </ul>
+            <p>
+              Connect your own AI API key and run smoothly on an everyday
+              laptop or desktop.
+            </p>
+          </article>
+
+          <article class="compare-card compare-card-emphasis">
+            <p class="badge">Private and offline</p>
+            <h3>100% Local AI Mode</h3>
+            <p class="compare-lead">Private offline PC</p>
+            <ul>
+              <li>Windows 10 or Windows 11</li>
+              <li><strong>16 GB RAM or more</strong></li>
+              <li>
+                A dedicated <strong>GPU</strong>, such as an NVIDIA RTX graphics
+                card
+              </li>
+            </ul>
+            <p>
+              Run local AI models directly on your computer with full privacy
+              and no cloud fees.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="mobile" aria-labelledby="mobile-heading">
+        <div class="mobile-panel">
+          <div class="mobile-copy">
+            <p class="eyebrow">Coming next</p>
+            <h2 id="mobile-heading">Coming Next: Inkline for Mobile</h2>
+            <p>
+              Voice-first prompting and saved templates are designed to travel
+              smoothly to phones alongside the Windows desktop app. The same
+              calm way of speaking a prompt and keeping your favorite templates
+              is planned for a quieter companion on the go.
+            </p>
+          </div>
+          <div class="mobile-mark" aria-hidden="true">
+            <img
+              src="assets/inkline-icon-mark.png"
+              width="1024"
+              height="1024"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-mark">
+            <img
+              src="assets/inkline-icon-mark.png"
+              width="1024"
+              height="1024"
+              alt="Inkline emblem"
+            />
+          </span>
+          <div>
+            <p class="footer-name">Inkline</p>
+            <p class="footer-tagline">A calm, voice-first writing workspace for Windows.</p>
+          </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Inkline. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="sr-only" id="comfort-status" aria-live="polite"></div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
