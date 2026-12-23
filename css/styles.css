@@ -396,7 +396,8 @@ h3 {
 .section-intro p,
 .card p,
 .compare-card p,
-.mobile-copy p {
+.mobile-copy p,
+.waitlist-subtitle {
   color: var(--text-muted);
 }
 
@@ -487,7 +488,8 @@ h3 {
 
 .card,
 .compare-card,
-.mobile-panel {
+.mobile-panel,
+.waitlist-panel {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -549,6 +551,107 @@ h3 {
 
 .compare-card li + li {
   margin-top: 0.35rem;
+}
+
+.waitlist-panel {
+  padding: 1.7rem 1.5rem 1.55rem;
+}
+
+.waitlist-copy h2 {
+  margin-bottom: 0.55rem;
+}
+
+.waitlist-subtitle {
+  margin: 0 0 1.25rem;
+  max-width: 38rem;
+}
+
+.waitlist-form {
+  max-width: 42rem;
+}
+
+.waitlist-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.waitlist-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 650;
+}
+
+.waitlist-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: stretch;
+}
+
+.waitlist-input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.7rem 1.05rem;
+  font: inherit;
+}
+
+.waitlist-input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.85;
+}
+
+.waitlist-input:hover,
+.waitlist-input:focus {
+  border-color: var(--accent);
+}
+
+.waitlist-input[aria-invalid="true"] {
+  border-color: #a56b62;
+}
+
+html[data-theme="light"] .waitlist-input[aria-invalid="true"] {
+  border-color: #8d564e;
+}
+
+.waitlist-submit {
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.waitlist-submit:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.waitlist-feedback {
+  min-height: 1.5rem;
+  margin: 0.75rem 0 0;
+  color: var(--text-muted);
+}
+
+.waitlist-feedback[data-state="error"] {
+  color: #d7a39b;
+}
+
+html[data-theme="light"] .waitlist-feedback[data-state="error"] {
+  color: #8d564e;
+}
+
+.waitlist-feedback[data-state="success"] {
+  color: var(--accent-text);
+}
+
+.waitlist-form.is-success .waitlist-fields,
+.waitlist-form.is-success .waitlist-submit {
+  display: none;
 }
 
 .mobile-panel {
@@ -687,7 +790,10 @@ h3 {
 
   .toolbar-group,
   .segmented,
-  .hero-actions {
+  .hero-actions,
+  .waitlist-row,
+  .waitlist-input,
+  .waitlist-submit {
     width: 100%;
   }
 
