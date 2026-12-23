@@ -291,6 +291,76 @@
         </div>
       </section>
 
+      <section
+        class="section"
+        id="waitlist"
+        aria-labelledby="waitlist-heading"
+      >
+        <div class="waitlist-panel">
+          <div class="waitlist-copy">
+            <p class="eyebrow">Waitlist</p>
+            <h2 id="waitlist-heading">Join the Inkline Waitlist</h2>
+            <p class="waitlist-subtitle">
+              Leave your email to hear when Inkline for Windows is ready to download.
+            </p>
+          </div>
+
+          <form
+            class="waitlist-form"
+            id="waitlist-form"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="access_key"
+              value="4b930bf3-cb1e-4c03-83ab-602eff5a0127"
+            />
+            <input type="hidden" name="subject" value="New Inkline Waitlist Signup" />
+            <input type="hidden" name="from_name" value="Inkline Website" />
+            <div class="waitlist-honeypot" aria-hidden="true">
+              <label for="waitlist-botcheck">Leave this field empty</label>
+              <input
+                type="checkbox"
+                id="waitlist-botcheck"
+                name="botcheck"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="waitlist-fields">
+              <label class="waitlist-label" for="waitlist-email">Email</label>
+              <div class="waitlist-row">
+                <input
+                  class="waitlist-input"
+                  id="waitlist-email"
+                  name="email"
+                  type="email"
+                  inputmode="email"
+                  autocomplete="email"
+                  spellcheck="false"
+                  required
+                  aria-required="true"
+                  aria-describedby="waitlist-feedback"
+                  placeholder="you@example.com"
+                />
+                <button class="button button-primary waitlist-submit" type="submit">
+                  Notify me when it launches
+                </button>
+              </div>
+            </div>
+
+            <p
+              class="waitlist-feedback"
+              id="waitlist-feedback"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
       <section class="section" id="mobile" aria-labelledby="mobile-heading">
         <div class="mobile-panel">
           <div class="mobile-copy">
